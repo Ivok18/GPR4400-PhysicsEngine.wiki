@@ -4,5 +4,6 @@ Ce dépôt github contient un moteur physique développé dans le cadre d'un pro
 
 # Comment utiliser le moteur physique ?
 
-Pour faire apparaître une entité dans l'espace, il suffit de placer le curseur de la souris à un l'endroit ou on veut qu'elle apparaisse, et appuyer sur:
+Pour créer une entité quelque part dans l'espace, il suffit d'y placer le curseur de la souris, et appuyer sur:
+- la touche R pour faire appraître un rectangle ![](https://postimg.cc/xJ3xZFfd)
 
