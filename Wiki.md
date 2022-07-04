@@ -68,7 +68,7 @@ _Vector entity2Position(16,80);_
 _float distance = (entity1Position - entity2Position).Magnitude();_                          
 ..
 
-## classe _Engine_
+## La classe _Engine_
 
 
 
