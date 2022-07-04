@@ -1,8 +1,8 @@
 # Que contient ce dépot github ?
 
-Ce dépôt github contient un moteur physique développé dans le cadre d'un projet de cours.
+Ce dépôt github contient un projet de cours, constitué d'un moteur physique, couplé aux fonctionnalités de la librairie graphique SFML.
 
-# Comment utiliser le moteur physique ?
+# Comment ça marche ?
 
 ## Créer une entité
 Pour créer une entité quelque part dans l'espace, il suffit de placer le curseur de la souris quelque part dans la scène, et d'appuyer sur:
