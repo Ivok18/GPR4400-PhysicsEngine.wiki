@@ -4,4 +4,4 @@ Ce dépôt github contient un moteur physique développé dans le cadre d'un pro
 
 # Comment utiliser le moteur physique ?
 
-Ce
+Toutes les fonctionnalités de ce moteur sont testables avec l'aide du clavier et de la souris.
