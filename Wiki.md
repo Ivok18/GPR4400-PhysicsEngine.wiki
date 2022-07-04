@@ -18,7 +18,7 @@ Pour créer des collisions hasardeuses entre les entités, il suffit d'appuyer s
 Pour nettoyer la scène, il suffit d'appuyer sur :
 - la touche **SHIFT**
 
-# Pour aller plus loin 
+# Vue d'ensemble des classes du projet, et leur utilisation
 ## Classes _Commons_
 Les classes commons contiennent des fonctionnalités annexes facilitant l'utilisation du moteur physique
 
@@ -31,22 +31,46 @@ fonction _**Randomize(int min, int max)**_
 Dans le moteur physique, les fonctionnalités de cette classe servent principalement à donner des formes aux entités    
   
 fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
-- retoune une forme rectangulaire :                                             
+- retourne une forme rectangulaire :                                             
 1. avec les dimensions du paramètre _**size**_, 
 2. à la position spécifiée par le paramètre _**position**_,
 3. ayant la couleur spécifiée au paramètre _**color**_
 
-fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
-- retoune une forme rectangulaire :                                             
-1. avec les dimensions du paramètre _**size**_, 
+fonction _**CreateCircleShape(float radius, Vector position, sf::Color color)**_
+- retourne une forme circulaire :                                             
+1. de rayon _**radius**_, 
 2. à la position spécifiée par le paramètre _**position**_,
 3. ayant la couleur spécifiée au paramètre _**color**_
 
-fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
-- retoune une forme rectangulaire :                                             
-1. avec les dimensions du paramètre _**size**_, 
+fonction _**CreateTriangleShape(Vector scale, Vector position, sf::Color color)**_
+- retoune une forme triangulaire :                                             
+1. avec l'échelle du paramètre _**scale**_, 
 2. à la position spécifiée par le paramètre _**position**_,
 3. ayant la couleur spécifiée au paramètre _**color**_
+
+### classe _Vector_
+Cette classe permet d'effectuer des opérations générales sur les vecteurs:
+- **addition**
+- **soustraction**
+- **produit scalaire**
+- **multiplication par un nombre**
+- **division par un nombre**
+
+Elle permet aussi d'obtenir : 
+- la **magnitude** d'un vecteur -> **_vectorTest.Magnitude()_** 
+- la **forme normalisée** d'un vecteur -> **_vectorTest.Normalized()_**
+
+Et d'uiliser les vecteurs comme des **conteneurs de données**, avec des positions par exemple.
+
+Exemples:                                                                            
+_Vector entity1Position(10,15);_                                       
+_Vector entity2Position(16,80);_                                 
+_float distance = (entity1Position - entity2Position).Magnitude();_                          
+..
+
+## classe _Engine_
+
+
 
 
 
