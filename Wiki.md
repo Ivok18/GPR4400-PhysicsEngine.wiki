@@ -26,9 +26,18 @@ Les classes commons contiennent des fonctionnalités annexes facilitant l'utilis
 fonction _**Randomize(int min, int max)**_ 
 - retourne un entier aléatoire entre min et max
 
+
 ### classe _ShapeBuilder_
-Dans le moteur physique, les fonctionnalités de cette classe servent principalement à donner une forme à une entité.
+Dans le moteur physique, les fonctionnalités de cette classe servent principalement à donner des formes aux entités    
+  
 fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
+- retoune une forme rectangulaire : 
+   avec les dimensions du paramètre _**size**_, 
+
+fonction _**CreateCircleShape(float radius size, Vector position, sf::Color color)**_
+- retoune une forme rectangulaire 
+
+
 
 
 
