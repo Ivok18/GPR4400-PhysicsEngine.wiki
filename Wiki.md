@@ -18,7 +18,8 @@ Pour créer des collisions hasardeuses entre les entités, il suffit d'appuyer s
 Pour nettoyer la scène, il suffit d'appuyer sur :
 - la touche **SHIFT**
 
-# Vue d'ensemble des classes
+# Pour aller plus loin 
+
 
 
 
