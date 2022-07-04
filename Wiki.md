@@ -4,4 +4,4 @@ Ce dépôt github contient un moteur physique développé dans le cadre d'un pro
 
 # Comment utiliser le moteur physique ?
 
-Toutes les fonctionnalités de ce moteur sont accessibles via le clavier et la souris.
+Pour faire apparaître une entité dans l'espace, il suffit de placer le curseur de la souris à un l'endroit ou on veut qu'elle apparaisse. 
