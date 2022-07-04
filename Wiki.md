@@ -4,10 +4,23 @@ Ce dépôt github contient un moteur physique développé dans le cadre d'un pro
 
 # Comment utiliser le moteur physique ?
 
-Pour créer une entité quelque part dans l'espace, il suffit d'y placer le curseur de la souris, et appuyer sur:
-- la touche R pour faire appraître un rectangle 
-- la touche T pour faire apparaître un triangle
-- la touche C pour faire apparaître un cercle
+## Créer une entité
+Pour créer une entité quelque part dans l'espace, il suffit de placer le curseur de la souris quelque part dans la scène, et d'appuyer sur:
+- **la touche R** pour faire apparaître un rectangle 
+- **la touche T** pour faire apparaître un triangle
+- **la touche C** pour faire apparaître un cercle
+
+## Créer des collisions hasardeuses entre les entités
+Pour créer des collisions hasardeuses entre les entités, il suffit d'appuyer sur:
+- la touche **ESPACE**
+
+## Nettoyer la scène
+Pour nettoyer la scène, il suffit d'appuyer sur :
+- la touche **SHIFT**
+
+
+
+
 
 
 
