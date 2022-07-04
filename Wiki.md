@@ -79,7 +79,7 @@ Elle contient la boucle du programme:
   
 La classe **_Engine_** assure la gestion des paramètres de la fenêtre d'affichage du projet par l'intermédiaire de son membre **_engineWindow_**.                  
 Elle possède un membre de type **_World_**, qui permet de mettre à jour les relations entre toutes les entités, et de les afficher dans la boucle du programme.                
-Elle fournit le _**deltatime**_ (temps écoulé entre chaque frame).
+Elle fournit le _**deltaTime**_ (temps écoulé entre chaque frame).
 
 
 
