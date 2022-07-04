@@ -31,11 +31,22 @@ fonction _**Randomize(int min, int max)**_
 Dans le moteur physique, les fonctionnalités de cette classe servent principalement à donner des formes aux entités    
   
 fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
-- retoune une forme rectangulaire : 
-   avec les dimensions du paramètre _**size**_, 
+- retoune une forme rectangulaire :                                             
+1. avec les dimensions du paramètre _**size**_, 
+2. à la position spécifiée par le paramètre _**position**_,
+3. ayant la couleur spécifiée au paramètre _**color**_
 
-fonction _**CreateCircleShape(float radius size, Vector position, sf::Color color)**_
-- retoune une forme rectangulaire 
+fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
+- retoune une forme rectangulaire :                                             
+1. avec les dimensions du paramètre _**size**_, 
+2. à la position spécifiée par le paramètre _**position**_,
+3. ayant la couleur spécifiée au paramètre _**color**_
+
+fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
+- retoune une forme rectangulaire :                                             
+1. avec les dimensions du paramètre _**size**_, 
+2. à la position spécifiée par le paramètre _**position**_,
+3. ayant la couleur spécifiée au paramètre _**color**_
 
 
 
