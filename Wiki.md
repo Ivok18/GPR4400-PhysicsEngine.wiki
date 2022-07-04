@@ -69,6 +69,19 @@ _float distance = (entity1Position - entity2Position).Magnitude();_
 ..
 
 ## La classe _Engine_
+ 
+Cette classe joue le rôle d'admnistrateur dans le programme du projet. 
+
+Elle contient la boucle du programme:
+1.  la fonction _**GetInputs()**_ gère les **interactions** entre l'**utilisateur et** le **programme**
+2.  la fonction _**Update()**_  **met à jour** les informations du programme
+3.  la fonction _**Render()**_  **affiche** le programme    
+  
+La classe **_Engine_** assure la gestion des paramètres de la fenêtre d'affichage du projet par l'intermédiaire de son membre **_engineWindow_**.                  
+Elle possède un membre de type **_World_**, qui permet de mettre à jour les relations entre toutes les entités, et de les afficher dans la boucle du programme.                
+Elle fournit le _**deltatime**_ (temps écoulé entre chaque frame).
+
+
 
 
 
