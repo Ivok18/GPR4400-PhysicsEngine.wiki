@@ -21,9 +21,14 @@ Pour nettoyer la scène, il suffit d'appuyer sur :
 # Pour aller plus loin 
 ## Classes _Commons_
 Les classes commons contiennent des fonctionnalités annexes facilitant l'utilisation du moteur physique
+
 ### classe _Random_
 fonction _**Randomize(int min, int max)**_ 
 - retourne un entier aléatoire entre min et max
+
+### classe _ShapeBuilder_
+Dans le moteur physique, les fonctionnalités de cette classe servent principalement à donner une forme à une entité.
+fonction _**CreateRectShape(Vector size, Vector position, sf::Color color)**_
 
 
 
