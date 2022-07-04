@@ -19,10 +19,11 @@ Pour nettoyer la scène, il suffit d'appuyer sur :
 - la touche **SHIFT**
 
 # Pour aller plus loin 
-## Classes Commons
+## Classes _Commons_
 Les classes commons contiennent des fonctionnalités annexes facilitant l'utilisation du moteur physique
-
-
+### classe _Random_
+fonction _**Randomize(int min, int max)**_ 
+- retourne un entier aléatoire entre min et max
 
 
 
