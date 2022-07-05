@@ -60,7 +60,7 @@ Elle permet aussi d'obtenir :
 - la **magnitude** d'un vecteur -> **_vectorTest.Magnitude()_** 
 - la **forme normalisée** d'un vecteur -> **_vectorTest.Normalized()_**
 
-Et d'uiliser les vecteurs comme des **conteneurs de données**, avec des positions par exemple.
+Et d'utiliser les vecteurs comme des **conteneurs de données**, avec des positions par exemple.
 
 Exemples:                                                                            
 _Vector entity1Position(10,15);_                                       
@@ -79,9 +79,28 @@ Elle contient la boucle du programme:
   
 La classe **_Engine_** assure la gestion des paramètres de la fenêtre d'affichage du projet par l'intermédiaire de son membre **__engineWindow_**.                                          
 Elle possède un membre de type **_World_**, qui dans la boucle du programme, permet de mettre à jour les relations entre toutes les entités, et de les afficher.                                              
-Elle fournit le _**deltaTime**_. (temps écoulé entre chaque frame)          
+Elle fournit le _**deltaTime**_. (temps écoulé entre chaque frame)      
 
+## La classe _World_
 
+### Gestion de l'espace avec la classe _Grid_
+
+La classe _**World**_ possède un membre _**_grid**_, qui est une instance de la classe _**Grid**_.           
+Cette dernière permet une gestion optimale des entités en mettant en place une **partition de l'espace simple** (ou spatial partitioning en anglais).   
+En effet, l'espace est divisée en arrière plan en petites cellules. Cette méthode permet d'éviter de faire des tests de collisions inutiles entre les entités.    
+
+### Gestion des entités dans le monde 
+
+C'est la classe _**World**_ qui stock les entités.     
+* Elle simule la quasi-totalité de leur comportement physique dans la fonction _**Update()**_ principalement via les fonctions :
+1. _**ManageCollisions()**_ 
+2. _**UpdateEntities(float dt)**_ (dt pour deltaTime)
+
+* Les fonctions suivantes sont utilisées dans la boucle du programme, dans la classe _**Engine**_,      
+et plus précisémment dans la fonction de _**GetInputs()**_, pour faire apparaître des entités selon la forme souhaitée.    
+1. _**SpawnRectangle(Vector size, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
+2. _**SpawnTriangle(Vector scale, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_            
+3. _**SpawnCircle(float radius, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
 
 
 
