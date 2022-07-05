@@ -117,7 +117,7 @@ Dans la fonction _**Update(World& world, float deltaTime)**_ de la classe Entity
  _**_rigidbody**_(_uniquement lorsqu'il est dynamique_), qui crée un mouvement.
 
 # Limites du programme
-Durant le développement de ce projet de cours, certaines problématiques, notamment liées aux collisions, ont été résolues en _"supprimant"_ des entités qui présentent un comportement qui n'a pu être résolu à temps. Bien que ce ne soit pas l'objectif désiré au départ, cela assure néanmoins une certaine cohérence visuelle dans l'utilisation de l'engine, en attendant une résolution définitive (_sans suppressions d'entités_) plus proche de l'objectif de départ dans de prochaines mises à jour.
+Durant le développement de ce projet de cours, certaines problématiques, notamment liées aux collisions, ont été résolues en _"supprimant"_ des entités qui présentent des comportement qui n'ont pas pu être résolu complètement résolus à temps. Bien que ce ne soit pas l'objectif désiré au départ, cela assure néanmoins une certaine cohérence visuelle dans l'utilisation de l'engine, en attendant une résolution définitive (_sans suppressions d'entités_), plus proche de l'objectif de départ dans de prochaines mises à jour.
 
 
 
