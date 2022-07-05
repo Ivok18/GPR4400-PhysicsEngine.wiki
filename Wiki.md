@@ -5,20 +5,20 @@ Ce dépôt github contient un projet de cours, constitué d'un moteur physique, 
 # Comment ça marche ?
 
 ## Créer une entité
-Pour créer une entité quelque part dans l'espace, il suffit de placer le curseur de la souris quelque part dans la scène, et d'appuyer sur:
+Pour créer une entité quelque part dans l'espace, il suffit de placer le curseur de la souris à un endroit choisi dans la scène, et d'appuyer sur:
 - **la touche R** pour faire apparaître un rectangle 
-- **la touche T** pour faire apparaître un triangle
-- **la touche C** pour faire apparaître un cercle
+- **la touche T** pour faire apparaître un triangle 
+- **la touche C** pour faire apparaître un cercle 
 
-## Créer des collisions hasardeuses entre les entités
-Pour créer des collisions hasardeuses entre les entités, il suffit d'appuyer sur:
+## Appliquer des forces aléatoires aux entités
+Pour appliquer des forces aléatoires aux entités, il suffit d'appuyer sur:
 - la touche **ESPACE**
 
 ## Nettoyer la scène
 Pour nettoyer la scène, il suffit d'appuyer sur :
 - la touche **SHIFT**
 
-# Vue d'ensemble des classes du projet, et leur utilisation
+# Vue d'ensemble du fonctionnement global des classes du projet
 ## Les classes _Commons_
 Les classes commons contiennent des fonctionnalités annexes facilitant l'utilisation du moteur physique
 
@@ -101,6 +101,16 @@ et plus précisémment dans la fonction _**GetInputs()**_, pour faire apparaîtr
 1. _**SpawnRectangle(Vector size, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
 2. _**SpawnTriangle(Vector scale, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_            
 3. _**SpawnCircle(float radius, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
+
+
+## La classe _**Entity**_
+
+Dans le programme du projet, une entité physique est composé de trois éléments :
+* Une **forme**, représentée par le pointeur unique **__shape_** de la classe _**Entity**_
+* Un _**collisionneur**_ représenté par le membre _**_collider**_, utilisé dans la **détection de collision**
+
+
+
 
 
 
