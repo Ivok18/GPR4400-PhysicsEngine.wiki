@@ -97,7 +97,7 @@ C'est la classe _**World**_ qui stock les entités.
 2. _**UpdateEntities(float dt)**_ (dt pour deltaTime)
 
 * Les fonctions suivantes sont utilisées dans la boucle du programme, dans la classe _**Engine**_,      
-et plus précisémment dans la fonction de _**GetInputs()**_, pour faire apparaître des entités selon la forme souhaitée.    
+et plus précisémment dans la fonction _**GetInputs()**_, pour faire apparaître des entités selon la forme souhaitée.    
 1. _**SpawnRectangle(Vector size, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
 2. _**SpawnTriangle(Vector scale, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_            
 3. _**SpawnCircle(float radius, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
