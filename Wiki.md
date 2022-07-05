@@ -92,9 +92,10 @@ En effet, l'espace est divisée en arrière plan en petites cellules. Cette mét
 ### Gestion des entités dans le monde 
 
 C'est la classe _**World**_ qui stock les entités.     
-* Elle simule la quasi-totalité de leur comportement physique dans la fonction _**Update()**_ principalement via les fonctions :
+* Elle simule la totalité de leur comportement physique dans la fonction _**Update()**_ via les deux fonctions principales:
 1. _**ManageCollisions()**_ 
-2. _**UpdateEntities(float dt)**_ (dt pour deltaTime)
+2. _**UpdateEntities(float dt)**_ (dt pour deltaTime)    
+
 
 * Les fonctions suivantes sont utilisées dans la boucle du programme, dans la classe _**Engine**_,      
 et plus précisémment dans la fonction _**GetInputs()**_, pour faire apparaître des entités selon la forme souhaitée.    
@@ -106,8 +107,18 @@ et plus précisémment dans la fonction _**GetInputs()**_, pour faire apparaîtr
 ## La classe _**Entity**_
 
 Dans le programme du projet, une entité physique est composé de trois éléments :
-* Une **forme**, représentée par le pointeur unique **__shape_** de la classe _**Entity**_
-* Un _**collisionneur**_ représenté par le membre _**_collider**_, utilisé dans la **détection de collision**
+* Une **forme**, représentée par le membre **__shape_** de la classe _**Entity**_.
+* Un  **collisionneur rectangulaire** représenté par le membre _**_collider**_, utilisé dans la **détection de collision**
+* Un **corps rigide** représenté par le membre _**_rigidbody**_. Ce dernier possède : 
+1. Une **vélocité**          
+2. Une **masse**
+3. Un **type** (_statique ou dynamique_)    
+Dans la fonction _**Update(World& world, float deltaTime)**_ de la classe Entity, c'est l'application des forces(ex: _gravité_) à la vélocité du  
+ _**_rigidbody**_(_uniquement lorsqu'il est dynamique_), qui crée un mouvement.
+
+# Limites du programme
+Durant le développement de ce projet de cours, certaines problématiques, notamment liées aux collisions, ont été résolues en _"supprimant"_ des entités qui présentent un comportement qui n'a pu être résolu à temps. Bien que ce ne soit pas l'objectif désiré au départ, cela assure néanmoins une certaine cohérence visuelle dans l'utilisation de l'engine, en attendant une résolution définitive (_sans suppressions d'entités_) plus proche de l'objectif de départ dans de prochaines mises à jour.
+
 
 
 
