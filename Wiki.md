@@ -77,7 +77,7 @@ Elle contient la boucle du programme:
 2.  la fonction _**Update()**_  **met à jour** les informations du programme
 3.  la fonction _**Render()**_  **affiche** le programme    
   
-La classe **_Engine_** assure la gestion des paramètres de la fenêtre d'affichage du projet par l'intermédiaire de son membre **_engineWindow_**.                                          
+La classe **_Engine_** assure la gestion des paramètres de la fenêtre d'affichage du projet par l'intermédiaire de son membre **__engineWindow_**.                                          
 Elle possède un membre de type **_World_**, qui dans la boucle du programme, permet de mettre à jour les relations entre toutes les entités, et de les afficher.                                              
 Elle fournit le _**deltaTime**_. (temps écoulé entre chaque frame)          
 
