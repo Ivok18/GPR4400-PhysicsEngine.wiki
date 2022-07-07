@@ -78,7 +78,7 @@ Elle contient la boucle du programme:
 3.  la fonction _**Render()**_  **affiche** le programme    
   
 La classe **_Engine_** assure la gestion des paramètres de la fenêtre d'affichage du projet par l'intermédiaire de son membre **__engineWindow_**.                                          
-Elle possède un membre de type **_World_**, qui dans la boucle du programme, permet de mettre à jour les relations entre toutes les entités, et de les afficher.                                              
+Elle possède un membre de type **_World_**, qui dans la boucle du programme (_voir ci-dessus_), permet de mettre à jour les relations entre toutes les entités, et de les afficher.                                              
 Elle fournit le _**deltaTime**_. (temps écoulé entre chaque frame)      
 
 ## La classe _World_
@@ -91,13 +91,13 @@ En effet, l'espace est divisée en arrière plan en petites cellules. Cette mét
 
 ### Gestion des entités dans le monde 
 
-C'est la classe _**World**_ qui stock les entités.     
+C'est la classe _**World**_ qui stocke les entités.     
 * Elle simule la totalité de leur comportement physique dans la fonction _**Update()**_ via les deux fonctions principales:
 1. _**ManageCollisions()**_ 
 2. _**UpdateEntities(float dt)**_ (dt pour deltaTime)    
 
 
-* Les fonctions suivantes sont utilisées dans la boucle du programme, dans la classe _**Engine**_,      
+* Les fonctions suivantes de la classe **_World_** sont utilisées dans la boucle du programme, dans la classe _**Engine**_,      
 et plus précisémment dans la fonction _**GetInputs()**_, pour faire apparaître des entités selon la forme souhaitée.    
 1. _**SpawnRectangle(Vector size, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_
 2. _**SpawnTriangle(Vector scale, Vector position, Vector velocity, BodyType bodyType, sf::Color color)**_            
@@ -108,7 +108,7 @@ et plus précisémment dans la fonction _**GetInputs()**_, pour faire apparaîtr
 
 Dans le programme du projet, une entité physique est composé de trois éléments :
 * Une **forme**, représentée par le membre **__shape_** de la classe _**Entity**_.
-* Un  **collisionneur rectangulaire** représenté par le membre _**_collider**_, utilisé dans la **détection de collision**
+* Un  **collisionneur rectangulaire** représenté par le membre _**_collider**_, utilisé dans la **détection de collisions**
 * Un **corps rigide** représenté par le membre _**_rigidbody**_. Ce dernier possède : 
 1. Une **vélocité**          
 2. Une **masse**
@@ -117,7 +117,7 @@ Dans la fonction _**Update(World& world, float deltaTime)**_ de la classe Entity
  _**_rigidbody**_(_uniquement lorsqu'il est dynamique_), qui crée un mouvement.
 
 # Limites du programme
-Durant le développement de ce projet de cours, certaines problématiques, notamment liées aux collisions, ont été résolues en _"supprimant"_ des entités qui présentent des comportement qui n'ont pas pu être résolu complètement résolus à temps. Bien que ce ne soit pas l'objectif désiré au départ, cela assure néanmoins une certaine cohérence visuelle dans l'utilisation de l'engine, en attendant une résolution définitive (_sans suppressions d'entités_), plus proche de l'objectif de départ dans de prochaines mises à jour.
+Durant le développement de ce projet de cours, certaines problématiques, notamment liées aux collisions, ont été résolues en _"supprimant"_ des entités qui présentent des comportement qui n'ont pas pu être complètement résolus à temps. Bien que ce ne soit pas l'objectif désiré au départ, cela assure néanmoins une certaine cohérence visuelle dans l'utilisation de l'engine, en attendant une résolution définitive (_sans suppressions d'entités_), plus proche de l'objectif de départ dans de prochaines mises à jour.
 
 
 
